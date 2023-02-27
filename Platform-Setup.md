@@ -36,6 +36,12 @@ You can get your package name from the [Android Game Options](https://manual.yoy
 8. In the extension panel just fill in the paths for the correct files (Android and/or iOS).<br>
       ![](https://github.com/YoYoGames/GMEXT-Firebase/blob/main/docs/assets/firebaseSetupExtensionOptions.png)
 
+> **:warning: IMPORTANT**
+>
+> As a measure of safety don't store the credential files in your project directory. Keep them in a separate folder as this avoids
+> problems with file being shared by accident if you have your project in a public repository.
+> These files will be automatically added to your project folder during compilation.
+
 9. You have now finished the main setup for all Firebase Android modules!<br>
 
 
@@ -81,9 +87,14 @@ You can get your package name from the [Android Game Options](https://manual.yoy
 9. In the extension panel just fill in the paths for the correct files (Android and/or iOS).<br>
       ![](https://github.com/YoYoGames/GMEXT-Firebase/blob/main/docs/assets/firebaseSetupExtensionOptions.png)
 
+> **:warning: IMPORTANT**
+>
+> As a measure of safety don't store the credential files in your project directory. Keep them in a separate folder as this avoids
+> problems with file being shared by accident if you have your project in a public repository.
+> These files will be automatically added to your project folder during compilation.
+
 10. Make sure to set up [CocoaPods](https://help.yoyogames.com/hc/en-us/articles/360008958858-iOS-and-tvOS-Using-CocoaPods) for your project *unless* you are only using the REST API in an extension (if one is provided -- not all extensions provide a REST API) or the Firebase Cloud Functions extension (which only uses a REST API).
 11. You have now finished the main setup for all Firebase iOS modules!
-
 
 <br><br>
 

@@ -7,7 +7,7 @@
   * ### [Authentication](Authentication)
     * ### [Guides](Guides_Authentication)
     * ### [Functions](Functions_Authentication)
-  * ### [Could Functions](Cloud-Functions)
+  * ### [Cloud Functions](Cloud-Functions)
   * ### [Cloud Messaging](Cloud-Messaging)
     * ### [Guides](Guides_Cloud-Messaging)
     * ### [Functions](Functions_Cloud-Messaging)

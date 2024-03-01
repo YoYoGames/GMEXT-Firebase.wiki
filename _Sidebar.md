@@ -8,7 +8,6 @@
     * ### [Guides](Guides_Authentication)
     * ### [Functions](Functions_Authentication)
   * ### [Could Functions](Could-Functions)
-    * ### [Guides](Guides_Could-Functions)
   * ### [Cloud Messaging](Cloud-Messaging)
     * ### [Guides](Guides_Cloud-Messaging)
     * ### [Functions](Functions_Cloud-Messaging)

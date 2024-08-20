@@ -28,7 +28,7 @@ This module includes a set of predefined constants that can be utilized for vari
 
 This function creates a local push notification to be delivered some time in the future.
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Push Notification Async Event](manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm).
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Push Notification Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm).
 
 <br>
 
@@ -60,7 +60,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Triggers:**
 
-> [Push Notification Async Event](manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm)
+> [Push Notification Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm)
 
 This event is triggered when the push notification is shown.
 
@@ -93,7 +93,7 @@ if(async_load[? "type"] == "Notification_Local")
     show_debug_message("notification_data: " + async_load[? "data"]);
 }
 ```
-When the notification is shown the [Push Notification Async Event](manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm) is also triggered. The details of the notification can be retrieved from the [async_load](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm) variable.
+When the notification is shown the [Push Notification Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm) is also triggered. The details of the notification can be retrieved from the [async_load](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm) variable.
 
 <br>
 
@@ -320,7 +320,7 @@ In the Async Social event the event type is checked. When it is the string `"Loc
 
 This function creates a local push notification on Android.
 
-This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Push Notification Async Event](manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm).
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Push Notification Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm).
 
 <br>
 
@@ -353,7 +353,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Triggers:**
 
-> [Push Notification Async Event](manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm)
+> [Push Notification Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm)
 
 This event is triggered when the push notification is shown.
 
@@ -386,7 +386,7 @@ if(async_load[? "type"] == "Notification_Local")
     show_debug_message("notification_data: " + async_load[? "data"]);
 }
 ```
-When the notification is shown the [Push Notification Async Event](manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm) is also triggered. The details of the notification can be retrieved from the [async_load](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm) variable.
+When the notification is shown the [Push Notification Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm) is also triggered. The details of the notification can be retrieved from the [async_load](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm) variable.
 
 <br>
 

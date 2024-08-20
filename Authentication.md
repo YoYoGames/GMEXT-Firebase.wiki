@@ -1443,7 +1443,7 @@ This function operates asynchronously, which means that it does not immediately 
 ```gml
 listenerId = FirebaseAuthentication_RecaptchaParams();
 ```
-In the code above we attempt to get the recaptcha parameters that can be used for phone number authentication (see [FirebaseAuthentication_LinkWithPhoneNumber](#FirebaseAuthentication_LinkWithPhoneNumber)). The function call will then return a listener ID (`listenerId`) that can be used inside a [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+In the code above we attempt to get the recaptcha parameters that can be used for phone number authentication (see [FirebaseAuthentication_LinkWithPhoneNumber](authentication#firebaseauthentication_linkwithphonenumber)). The function call will then return a listener ID (`listenerId`) that can be used inside a [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 ```gml
 if (async_load[? "type"] == "FirebaseAuthentication_RecaptchaParams")

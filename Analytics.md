@@ -14,6 +14,8 @@ Check the [official page](https://firebase.google.com/products/analytics) for mo
 
 Before starting to use any Firebase extensions, you are required to follow some initial configuration steps. However if you've already done these for any of the other modules you can skip this configuration section and go straight to using the API functions.
 
+* [Platform Setup](Platform_Setup)
+
 ## Functions
 
 The following functions are given for working with Analytics extension:
@@ -115,7 +117,7 @@ if (global.stopDataCollection)
     FirebaseAnalytics_SetAnalyticsCollectionEnabled(false);
 }
 ```
-The code above will check if a global variable is set to true (`global.stopDataCollection`) and if so we will clear the local collected data for this extension and disable the analytics data collection (using the function [FirebaseAnalytics_SetAnalyticsCollectionEnabled](#FirebaseAnalytics_SetAnalyticsCollectionEnabled)).
+The code above will check if a global variable is set to true (`global.stopDataCollection`) and if so we will clear the local collected data for this extension and disable the analytics data collection (using the function [FirebaseAnalytics_SetAnalyticsCollectionEnabled](analytics#firebaseanalytics_setanalyticscollectionenabled)).
 
 <br>
 
@@ -162,7 +164,7 @@ if (global.stopDataCollection)
     FirebaseAnalytics_SetAnalyticsCollectionEnabled(false);
 }
 ```
-The code above will check if a global variable is set to true and if so we will clear the local collected data (using the function [FirebaseAnalytics_ResetAnalyticsData](#FirebaseAnalytics_ResetAnalyticsData)) for this extension and disable the analytics data collection.
+The code above will check if a global variable is set to true and if so we will clear the local collected data (using the function [FirebaseAnalytics_ResetAnalyticsData](analytics#firebaseanalytics_resetanalyticsdata)) for this extension and disable the analytics data collection.
 
 <br>
 
@@ -210,7 +212,7 @@ var _parameters = {
 
 FirebaseAnalytics_SetDefaultEventParameters(json_stringify(_parameters));
 ```
-With the code above we are setting the default parameters to be used on all further calls to [FirebaseAnalytics_LogEvent](#FirebaseAnalytics_LogEvent). First we create a struct (`parameters`) with a `"playerName"` and `"bossName"` keys, the boss name is set to `pointer_null` meaning it will be removed from the set of default event parameters.
+With the code above we are setting the default parameters to be used on all further calls to [FirebaseAnalytics_LogEvent](analytics#firebaseanalytics_logevent). First we create a struct (`_parameters`) with a `"playerName"` and `"bossName"` keys, the boss name is set to `pointer_null` meaning it will be removed from the set of default event parameters.
 
 <br>
 

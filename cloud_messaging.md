@@ -252,7 +252,7 @@ The code above checks if auto-initialization is enabled (using the [FirebaseClou
 
 # FirebaseCloudMessaging_SubscribeToTopic
 
-Subscribes the user to the given topic in the background. The subscription operation is persistent and will keep retrying until it is successful. This uses the FCM registration token to identify the app instance, generating one if it does not exist (see [FirebaseCloudMessaging_GetToken](#FirebaseCloudMessaging_GetToken)), which periodically sends data to the Firebase backend when auto-init is enabled. To delete the data, delete the token (see [FirebaseCloudMessaging_DeleteToken](cloud_messaging#firebasecloudmessaging_deletetoken)).
+Subscribes the user to the given topic in the background. The subscription operation is persistent and will keep retrying until it is successful. This uses the FCM registration token to identify the app instance, generating one if it does not exist (see [FirebaseCloudMessaging_GetToken](cloud_messaging#firebasecloudmessaging_gettoken)), which periodically sends data to the Firebase backend when auto-init is enabled. To delete the data, delete the token (see [FirebaseCloudMessaging_DeleteToken](cloud_messaging#firebasecloudmessaging_deletetoken)).
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 

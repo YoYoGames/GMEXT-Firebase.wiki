@@ -81,7 +81,7 @@ exception_unhandled_handler(function(_exception) {
     show_debug_message(_info);
 });
 ```
-The code above catches all the exceptions and trigger a **fatal error** report with the information from the exception converted to a string (using the function [json_stringify](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_stringify.htm) and will also print the same information to the debug console.
+The code above catches all the exceptions and trigger a **fatal error** report with the information from the exception converted to a string (using the function [json_stringify](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_stringify.htm)) and will also print the same information to the debug console.
 
 <br>
 
@@ -433,7 +433,7 @@ if (async_load[? "type"] == "FirebaseCrashlytics_UnsentReports_Check")
     }
 }
 ```
-The code above matches the response against the correct event **type** , and if there are unsent reports we proceed to send them to the Crashlytics servers (using the function [FirebaseCrashlytics_UnsentReports_Send](crashlytics#firebasecrashlytics_unsentreports_send)).
+The code above matches the response against the correct event **type**, and if there are unsent reports we proceed to send them to the Crashlytics servers (using the function [FirebaseCrashlytics_UnsentReports_Send](crashlytics#firebasecrashlytics_unsentreports_send)).
 
 <br>
 

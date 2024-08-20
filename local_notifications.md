@@ -16,7 +16,7 @@ This module offers a collection of functions designed to address specific tasks 
 
 This module includes a set of predefined constants that can be utilized for various purposes. Browse through the available constants to find values relevant to your needs and enhance the efficiency of your code.
 
-* [LocalPushNotification_iOS_Permission_Status](local_notifications#localpushnotification_ios_permission_status)
+* [LocalPushNotification_iOS_Permission](local_notifications#localpushnotification_ios_permission)
 
 <br>
 
@@ -54,7 +54,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Returns:**
 
-> N/A
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -167,7 +167,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Returns:**
 
-> N/A
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -221,7 +221,7 @@ switch(async_load[? "type"])
 }
 ```
 In the Async Social event the event type is checked. A type of `"LocalPushNotification_iOS_Permission_Request"` indicates a response to the earlier request.
-If the request was unsuccesful further code execution is stopped. If it was successful, the corresponding value of [LocalPushNotification_iOS_Permission_Status](local_notifications#localpushnotification_ios_permission_status) is assigned to the variable `iOS_permission_status`.
+If the request was unsuccesful, further code execution is stopped. If it was successful, the corresponding value of [LocalPushNotification_iOS_Permission](local_notifications#localpushnotification_ios_permission) is assigned to the variable `iOS_permission_status`.
 
 <br>
 
@@ -264,7 +264,7 @@ This function operates asynchronously, which means that it does not immediately 
 |Key|Type|Description|
 |----|----|----|
 |type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The string `"LocalPushNotification_iOS_Permission_Status"`|
-|value|[LocalPushNotification_iOS_Permission_Status](local_notifications#localpushnotification_ios_permission_status)|The status of the permission|
+|value|[LocalPushNotification_iOS_Permission](local_notifications#localpushnotification_ios_permission)|The status of the permission|
 
 <br>
 
@@ -347,7 +347,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Returns:**
 
-> N/A
+> [Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)
 
 <br>
 
@@ -396,7 +396,7 @@ When the notification is shown the [Push Notification Async Event](manual.gamema
 
 <p align="right"><a href="#top">Back To Top</a></p>
 
-# LocalPushNotification_iOS_Permission_Status
+# LocalPushNotification_iOS_Permission
 
 This set of constants holds the possible values for the permission on iOS.
 

@@ -15,9 +15,9 @@ Check the [official page](https://firebase.google.com/docs/auth) for more inform
 
 Before starting to use any Firebase extensions, you are required to follow some initial configuration steps.
 
-[Create Project](Guides_Analytics#Create_Project) (skip this if you already have a project)
-[Firebase Console](Guides_Authentication#Firebase_Console) (enabling Firebase Authentication)
-[Platform Setup](Guides_Authentication#Platform Setup) (configure SDKs or REST API)
+* [Create Project](Guides_Analytics#Create_Project) (skip this if you already have a project)
+* [Firebase Console](Guides_Authentication#Firebase_Console) (enabling Firebase Authentication)
+* [Platform Setup](Guides_Authentication#Platform_Setup) (configure SDKs or REST API)
 
 ## Compatibility
 
@@ -39,14 +39,14 @@ Below is the GameMaker compatibility table for each provider depending on the ta
 
 These are the available authentication setup guides that you can follow to implement the desired authentication method in your project.
 
-[Apple](LogIns_Authentication#Apple Authentication)
-[Custom](LogIns_Authentication#Custom Authentication)
-[Email](LogIns_Authentication#Email_Authentication)
-[Facebook](LogIns_Authentication#Facebook Authentication)
-[GameCenter](LogIns_Authentication#GameCenter Authentication)
-[Google](LogIns_Authentication#Google Authentication)
-[GooglePlay](LogIns_Authentication#Google_Play_Services_Authentication)
-[Phone](LogIns_Authentication#Phone Authentication)
+* [Apple](LogIns_Authentication#Apple_Authentication)
+* [Custom](LogIns_Authentication#Custom_Authentication)
+* [Email](LogIns_Authentication#Email_Authentication)
+* [Facebook](LogIns_Authentication#Facebook_Authentication)
+* [GameCenter](LogIns_Authentication#GameCenter_Authentication)
+* [Google](LogIns_Authentication#Google_Authentication)
+* [GooglePlay](LogIns_Authentication#Google_Play_Services_Authentication)
+* [Phone](LogIns_Authentication#Phone_Authentication)
 
 ## Functions
 
@@ -166,7 +166,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_ChangeDisplayName")
     }
 }
 ```
-The code above matches the response against the correct event **type** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event **type**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -242,7 +242,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_ChangeEmail")
     }
 }
 ```
-The code above matches the response against the correct event **type** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event **type**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -318,7 +318,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_ChangePassword")
     }
 }
 ```
-The code above matches the response against the correct event **type** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event **type**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -466,7 +466,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_DeleteAccount")
     }
 }
 ```
-The code above matches the response against the correct event **type** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event **type**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -657,7 +657,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_ReauthenticateWithEmail")
     }
 }
 ```
-The code above matches the response against the correct event **type** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event **type**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -1012,7 +1012,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_LinkWithEmailPassword")
     }
 }
 ```
-The code above matches the response against the correct event **type** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event **type**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -1088,7 +1088,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_LinkWithEmailPassword")
     }
 }
 ```
-The code above matches the response against the correct event **type** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event **type**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -1163,7 +1163,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_LinkWithPhoneNumber")
     }
 }
 ```
-The code above matches the response against the correct event **type** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event **type**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -1237,7 +1237,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_ReauthenticateWithEmail")
     }
 }
 ```
-The code above matches the response against the correct event **type** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event **type**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -1313,7 +1313,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_ReauthenticateWithOAuth")
     }
 }
 ```
-The code above matches the response against the correct event **type** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event **type**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -1388,7 +1388,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_ReauthenticateWithPhoneNumbe
     }
 }
 ```
-The code above matches the response against the correct event **type** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event **type**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -1459,7 +1459,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_RecaptchaParams")
     }
 }
 ```
-The code above matches the response against the correct event **type** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event **type**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -1529,7 +1529,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_RefreshUserData")
     }
 }
 ```
-The code above matches the response against the correct event **type** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event **type**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -1601,7 +1601,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_RefreshUserData")
     }
 }
 ```
-The code above matches the response against the correct event **type** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event **type**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -1674,7 +1674,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_SendPasswordResetEmail")
     }
 }
 ```
-The code above matches the response against the correct event **type** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event **type**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -1748,7 +1748,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_SendVerificationCode")
     }
 }
 ```
-The code above matches the response against the correct event **type** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event **type**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -1817,7 +1817,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_SignIn_Anonymously")
     }
 }
 ```
-The code above matches the response against the correct event **type** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event **type**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -1891,7 +1891,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_SignIn_Email")
     }
 }
 ```
-The code above matches the response against the correct event **type** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event **type**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -1967,7 +1967,7 @@ if (async_load[? "type"] == "FirebaseAuthentication_SignIn_OAuth")
     }
 }
 ```
-The code above matches the response against the correct event **type** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event **type**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -2040,7 +2040,7 @@ if (async_load[? "id"] == listenerId)
     }
 }
 ```
-The code above matches the response against the correct event listener **id** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event listener **id**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -2116,7 +2116,7 @@ if (async_load[? "id"] == listenerId)
     }
 }
 ```
-The code above matches the response against the correct event listener **id** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event listener **id**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -2230,7 +2230,7 @@ if (async_load[? "id"] == listenerId)
     }
 }
 ```
-The code above matches the response against the correct event listener **id** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event listener **id**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -2303,7 +2303,7 @@ if (async_load[? "id"] == listenerId)
     }
 }
 ```
-The code above matches the response against the correct event listener **id** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event listener **id**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -2377,7 +2377,7 @@ if (async_load[? "id"] == listenerId)
     }
 }
 ```
-The code above matches the response against the correct event listener **id** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event listener **id**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -2454,7 +2454,7 @@ if (async_load[? "id"] == listenerId)
     }
 }
 ```
-The code above matches the response against the correct event listener **id** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event listener **id**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -2527,7 +2527,7 @@ if (async_load[? "id"] == listenerId)
     }
 }
 ```
-The code above matches the response against the correct event listener **id** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event listener **id**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -2605,7 +2605,7 @@ if (async_load[? "id"] == listenerId)
     }
 }
 ```
-The code above matches the response against the correct event listener **id** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event listener **id**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -2679,7 +2679,7 @@ if (async_load[? "id"] == listenerId)
     }
 }
 ```
-The code above matches the response against the correct event listener **id** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event listener **id**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 
@@ -2757,7 +2757,7 @@ if (async_load[? "id"] == listenerId)
     }
 }
 ```
-The code above matches the response against the correct event listener **id** , checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
+The code above matches the response against the correct event listener **id**, checks for a **status** value of `200` meaning that it was successful and logs the result of the task.
 
 <br>
 

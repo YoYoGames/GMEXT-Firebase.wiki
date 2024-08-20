@@ -13,11 +13,11 @@ Before starting to use any Firebase extensions, you are required to follow some 
 
 > [!NOTE]
 >
->  The **SDK** version is only available for the Android, iOS and Web targets; if you're targeting other devices please follow the steps for **REST API** .
+>  The **SDK** version is only available for the Android, iOS and Web targets; if you're targeting other devices please follow the steps for **REST API**.
 
-[Create Project](Guides_Analytics#Create_Project) (skip this if you already have a project)
-[Firebase Console](Guides_Firestore#Firebase_Console) (enabling Firebase Firestore)
-[Platform Setup](Guides_Firestore#Platform_Setup) (configuring SDKs or REST API)
+* [Create Project](Guides_Analytics#Create_Project) (skip this if you already have a project)
+* [Firebase Console](Guides_Firestore#Firebase_Console) (enabling Firebase Firestore)
+* [Platform Setup](Guides_Firestore#Platform_Setup) (configuring SDKs or REST API)
 
 ## Functions
 
@@ -168,7 +168,7 @@ if (async_load[? "type"] == "FirebaseFirestore_Document_Delete")
     }
     else
     {
-        var errorMessage = async_load[?"errorMessage"];
+        var _errorMessage = async_load[?"errorMessage"];
     }
 }
 ```
@@ -219,7 +219,7 @@ This function is the entry point for database interactions using the Firebase Fi
 ```gml
 var _data = { name: "Hero", level: 99 };
 var _json = json_stringify(_data);
-FirebaseFirestore("playersCollection/heroDocument").Set(json);
+FirebaseFirestore("playersCollection/heroDocument").Set(_json);
 ```
 The code sample above will create a data structure (`_data`) that will be stored inside the database. This data needs to be converted to string using the [json_stringify](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_stringify.htm) function. Afterwards it creates a &lt;dbReference&gt; to the path `"playersCollection/heroDocument"` and calls the [&lt;dbReference&gt;.Set](firestore#dbreferenceset) method on it (setting the database path to the specified value).
 
@@ -292,7 +292,7 @@ if (async_load[? "type"] == "FirebaseFirestore_Document_Listener")
     }
     else
     {
-        var errorMessage = async_load[? "errorMessage"];
+        var _errorMessage = async_load[? "errorMessage"];
     }
 }
 ```

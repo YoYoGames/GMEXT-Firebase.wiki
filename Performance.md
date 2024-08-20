@@ -52,7 +52,7 @@ Trace allows you to set beginning and end of a certain action in your app. This 
 
 # FirebasePerformance_isPerformanceCollectionEnabled
 
-Returns whether performance monitoring is enabled or disabled. This respects the Firebase Performance specific values first, and if these aren't set, uses the Firebase wide data collection switch.
+This function returns whether performance monitoring is enabled or disabled. This respects the Firebase Performance specific values first, and if these aren't set, uses the Firebase wide data collection switch.
 
 <br>
 
@@ -91,7 +91,7 @@ The above code shows a code example.
 
 # FirebasePerformance_setPerformanceCollectionEnabled
 
-Enables or disables performance monitoring. This setting is persisted and applied on future invocations of your application. By default, performance monitoring is enabled.
+This function enables or disables performance monitoring. This setting is persisted and applied on future invocations of your application. By default, performance monitoring is enabled.
 
 To disable performance monitoring before of start the app in the extension injection change `firebase_performance_collection_enabled` to false.
 
@@ -136,7 +136,7 @@ The above code shows a code example.
 
 # FirebasePerformance_HttpMetric_Attribute_Get
 
-Returns the value of an attribute.
+This function returns the value of an attribute.
 
 > [!NOTE]
 >
@@ -170,7 +170,7 @@ Returns the value of an attribute.
 **Example:**
 
 ```gml
-FirebasePerformance_HttpMetric_Create(httpMetric,"yoyogames.com","GET");
+FirebasePerformance_HttpMetric_Create(httpMetric,"gamemaker.io","GET");
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key1","value1");
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key2","value2");
 show_debug_message(FirebasePerformance_HttpMetric_Attribute_Get(httpMetric));
@@ -195,7 +195,7 @@ The above code shows a code example.
 
 # FirebasePerformance_HttpMetric_Attribute_GetAll
 
-Returns all attributes in JSON format.
+This function returns all attributes in JSON format.
 
 > [!NOTE]
 >
@@ -229,7 +229,7 @@ Returns all attributes in JSON format.
 **Example:**
 
 ```gml
-FirebasePerformance_HttpMetric_Create(httpMetric,"yoyogames.com","GET");
+FirebasePerformance_HttpMetric_Create(httpMetric,"gamemaker.io","GET");
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key1","value1");
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key2","value2");
 show_debug_message(FirebasePerformance_HttpMetric_Attribute_Get(httpMetric));
@@ -254,7 +254,7 @@ The above code shows a code example.
 
 # FirebasePerformance_HttpMetric_Attribute_Put
 
-Sets a String value for the specified attribute. Updates the value of the attribute if the attribute already exists.
+This function sets a String value for the specified attribute. Updates the value of the attribute if the attribute already exists.
 
 > [!NOTE]
 >
@@ -289,7 +289,7 @@ Sets a String value for the specified attribute. Updates the value of the attrib
 **Example:**
 
 ```gml
-FirebasePerformance_HttpMetric_Create(httpMetric,"yoyogames.com","GET");
+FirebasePerformance_HttpMetric_Create(httpMetric,"gamemaker.io","GET");
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key1","value1");
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key2","value2");
 show_debug_message(FirebasePerformance_HttpMetric_Attribute_Get(httpMetric));
@@ -314,7 +314,7 @@ The above code shows a code example.
 
 # FirebasePerformance_HttpMetric_Attribute_Remove
 
-Removes an already added attribute from the HttpMetric.
+This function removes an already added attribute from the HttpMetric.
 
 > [!NOTE]
 >
@@ -348,7 +348,7 @@ Removes an already added attribute from the HttpMetric.
 **Example:**
 
 ```gml
-FirebasePerformance_HttpMetric_Create(httpMetric,"yoyogames.com","GET");
+FirebasePerformance_HttpMetric_Create(httpMetric,"gamemaker.io","GET");
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key1","value1");
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key2","value2");
 show_debug_message(FirebasePerformance_HttpMetric_Attribute_Get(httpMetric));
@@ -373,7 +373,7 @@ The above code shows a code example.
 
 # FirebasePerformance_HttpMetric_Create
 
-Creates a HttpMetric object for collecting network performance data for one request/response
+This function creates a HttpMetric object for collecting network performance data for one request/response.
 
 <br>
 
@@ -429,7 +429,7 @@ The above code shows a code example.
 
 # FirebasePerformance_HttpMetric_SetHttpResponseCode
 
-Sets the httpResponse code of the request
+This function sets the HTTP response code of the request.
 
 <br>
 
@@ -459,7 +459,7 @@ Sets the httpResponse code of the request
 **Example:**
 
 ```gml
-FirebasePerformance_HttpMetric_Create(httpMetric,"yoyogames.com","GET");
+FirebasePerformance_HttpMetric_Create(httpMetric,"gamemaker.io","GET");
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key1","value1");
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key2","value2");
 show_debug_message(FirebasePerformance_HttpMetric_Attribute_Get(httpMetric));
@@ -484,7 +484,7 @@ The above code shows a code example.
 
 # FirebasePerformance_HttpMetric_SetRequestPayloadSize
 
-Sets the size of the request payload.
+This function sets the size of the request payload.
 
 <br>
 
@@ -513,7 +513,7 @@ Sets the size of the request payload.
 **Example:**
 
 ```gml
-FirebasePerformance_HttpMetric_Create(httpMetric,"yoyogames.com","GET");
+FirebasePerformance_HttpMetric_Create(httpMetric,"gamemaker.io","GET");
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key1","value1");
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key2","value2");
 show_debug_message(FirebasePerformance_HttpMetric_Attribute_Get(httpMetric));
@@ -538,7 +538,7 @@ The above code shows a code example.
 
 # FirebasePerformance_HttpMetric_SetResponseContentType
 
-Content type of the response such as text/html, application/json, etc.
+This function sets the content type of the response such as text/html, application/json, etc.
 
 <br>
 
@@ -568,7 +568,7 @@ Content type of the response such as text/html, application/json, etc.
 **Example:**
 
 ```gml
-FirebasePerformance_HttpMetric_Create(httpMetric,"yoyogames.com","GET");
+FirebasePerformance_HttpMetric_Create(httpMetric,"gamemaker.io","GET");
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key1","value1");
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key2","value2");
 show_debug_message(FirebasePerformance_HttpMetric_Attribute_Get(httpMetric));
@@ -593,7 +593,7 @@ The above code shows a code example.
 
 # FirebasePerformance_HttpMetric_SetResponsePayloadSize
 
-Sets the size of the response payload
+This function sets the size of the response payload.
 
 <br>
 
@@ -623,7 +623,7 @@ Sets the size of the response payload
 **Example:**
 
 ```gml
-FirebasePerformance_HttpMetric_Create(httpMetric,"yoyogames.com","GET");
+FirebasePerformance_HttpMetric_Create(httpMetric,"gamemaker.io","GET");
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key1","value1");
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key2","value2");
 show_debug_message(FirebasePerformance_HttpMetric_Attribute_Get(httpMetric));
@@ -648,7 +648,7 @@ The above code shows a code example.
 
 # FirebasePerformance_HttpMetric_Start
 
-Marks the start time of the request
+This function marks the start time of the request.
 
 <br>
 
@@ -677,7 +677,7 @@ Marks the start time of the request
 **Example:**
 
 ```gml
-FirebasePerformance_HttpMetric_Create(httpMetric,"yoyogames.com","GET")
+FirebasePerformance_HttpMetric_Create(httpMetric,"gamemaker.io","GET")
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key1","value1");
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key2","value2");
 show_debug_message(FirebasePerformance_HttpMetric_Attribute_Get(httpMetric));
@@ -703,7 +703,7 @@ The above code shows a code example.
 
 # FirebasePerformance_HttpMetric_Stop
 
-Marks the end time of the response and queues the network request metric on the device for transmission. Check logcat for transmission info.
+This function marks the end time of the response and queues the network request metric on the device for transmission. Check logcat for transmission info.
 
 <br>
 
@@ -732,7 +732,7 @@ Marks the end time of the response and queues the network request metric on the 
 **Example:**
 
 ```gml
-FirebasePerformance_HttpMetric_Create(httpMetric,"yoyogames.com","GET");
+FirebasePerformance_HttpMetric_Create(httpMetric,"gamemaker.io","GET");
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key1","value1");
 FirebasePerformance_HttpMetric_Attribute_Put(httpMetric,"key2","value2");
 show_debug_message(FirebasePerformance_HttpMetric_Attribute_Get(httpMetric));
@@ -757,7 +757,7 @@ FirebasePerformance_HttpMetric_Stop(httpMetric);
 
 # FirebasePerformance_Trace_Attribute_GetAll
 
-Returns the map of all the attributes added to this trace.
+This function returns the map of all the attributes added to this trace.
 
 > [!NOTE]
 >
@@ -815,7 +815,7 @@ The above code shows a code example.
 
 # FirebasePerformance_Trace_Attribute_Put
 
-Sets a String value for the specified attribute.
+This function sets a String value for the specified attribute.
 
 > [!NOTE]
 >
@@ -875,7 +875,7 @@ The above code shows a code example.
 
 # FirebasePerformance_Trace_Attribute_Remove
 
-Removes an already added attribute from the Traces. If the trace has been stopped, this method returns without removing the attribute.
+This function removes an already added attribute from the Traces. If the trace has been stopped, this method returns without removing the attribute.
 
 > [!NOTE]
 >
@@ -934,7 +934,7 @@ The above code shows a code example.
 
 # FirebasePerformance_Trace_Create
 
-Creates a Trace object with given name.
+This function creates a Trace object with given name.
 
 <br>
 
@@ -988,7 +988,7 @@ The above code shows a code example.
 
 # FirebasePerformance_Trace_Metric_GetLong
 
-Gets the value of the metric with the given name in the current trace. If a metric with the given name doesn't exist, it is NOT created and a 0 is returned. This method is atomic.
+This function gets the value of the metric with the given name in the current trace. If a metric with the given name doesn't exist, it is NOT created and a 0 is returned. This method is atomic.
 
 <br>
 
@@ -1043,7 +1043,7 @@ The above code shows a code example.
 
 # FirebasePerformance_Trace_Metric_Increment
 
-Atomically increments the metric with the given name in this trace by the incrementBy value. If the metric does not exist, a new one will be created. If the trace has not been started or has already been stopped, returns immediately without taking action.
+This function atomically increments the metric with the given name in this trace by the incrementBy value. If the metric does not exist, a new one will be created. If the trace has not been started or has already been stopped, returns immediately without taking action.
 
 <br>
 
@@ -1099,7 +1099,7 @@ The above code shows a code example.
 
 # FirebasePerformance_Trace_Metric_Put
 
-Sets the value of the metric with the given name in this trace to the value provided. If a metric with the given name doesn't exist, a new one will be created. If the trace has not been started or has already been stopped, returns immediately without taking action. This method is atomic.
+This function sets the value of the metric with the given name in this trace to the value provided. If a metric with the given name doesn't exist, a new one will be created. If the trace has not been started or has already been stopped, returns immediately without taking action. This method is atomic.
 
 <br>
 
@@ -1155,16 +1155,19 @@ The above code shows a code example.
 
 # FirebasePerformance_Trace_Start
 
-Starts this trace.
-|name|Trace nam|
+This function starts the trace.
 
 <br>
 
 **Syntax:**
 
 > ```gml
-> FirebasePerformance_Trace_Start()
+> FirebasePerformance_Trace_Start(name)
 > ```
+
+|Argument|Type|Description|
+|----|----|----|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The trace name|
 
 <br>
 
@@ -1206,7 +1209,7 @@ The above code shows a code example.
 
 # FirebasePerformance_Trace_Stop
 
-Stops this trace.
+This function stops the trace with the given name.
 
 <br>
 

@@ -11,8 +11,8 @@ Check the [official page](https://firebase.google.com/docs/remote-config) for mo
 
 Before you can start using any Firebase module extensions you are required to follow some initial configuration. However if you've already done these for any of the other modules you can skip this configuration section and go straight to using the API functions.
 
-[Create Project](Guides_Analytics#Create_Project)
-[Platform Setup](Guides_Cloud-Messaging#Platform_Setup) ( **Remote Config** enabling steps are required)
+* [Create Project](Guides_Analytics#Create_Project)
+* [Platform Setup](Guides_Cloud_Messaging#Platform_Setup) (**Remote Config** enabling steps are required)
 
 ## Functions
 
@@ -94,7 +94,7 @@ if (async_load[? "type"] == "FirebaseRemoteConfig_FetchAndActivate")
     }
 }
 ```
-The code above matches the response against the correct event **type** , and if the function task succeeded it gets all keys (using the function [FirebaseRemoteConfig_GetKeys](remote_config#firebaseremoteconfig_getkeys)) that are afterwards parsed into an array (using the [json_parse](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_parse.htm) function). Finally it gets all their values as strings (using [FirebaseRemoteConfig_GetString](remote_config#firebaseremoteconfig_getstring) and logs them to the console.
+The code above matches the response against the correct event **type**, and if the function task succeeded it gets all keys (using the function [FirebaseRemoteConfig_GetKeys](remote_config#firebaseremoteconfig_getkeys)) that are afterwards parsed into an array (using the [json_parse](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_parse.htm) function). Finally it gets all their values as strings (using [FirebaseRemoteConfig_GetString](remote_config#firebaseremoteconfig_getstring) and logs them to the console.
 
 <br>
 
@@ -185,8 +185,8 @@ show_debug_message("Remote Config Data:");
 
 for(var i = 0 ; i < _count; i++)
 {
-     var key = keys[i];
-     show_debug_message("key: " + FirebaseRemoteConfig_GetString(key)));
+     var _key = _keys[i];
+     show_debug_message("key: " + FirebaseRemoteConfig_GetString(_key)));
 }
 ```
 The code above gets all keys (using the function [FirebaseRemoteConfig_GetKeys](remote_config#firebaseremoteconfig_getkeys)) that are afterwards parsed into an array (using the [json_parse](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_parse.htm) function). Finally it gets all their values as strings (using [FirebaseRemoteConfig_GetString](remote_config#firebaseremoteconfig_getstring) and logs them to the console.
@@ -407,7 +407,7 @@ var _jsonData = { name: "John", age: 10 };
 FirebaseRemoteConfig_SetDefaultsAsync(json_stringify(_jsonData));
 
 ```
-In the code above we request to set the default values for the parameters inside the struct (`jsonData`) the struct is then converted to JSON formatted string (using the built-in function [json_stringify](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_stringify.htm)). The function callback can be caught inside a [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+In the code above we request to set the default values for the parameters inside the struct (`_jsonData`) the struct is then converted to JSON formatted string (using the built-in function [json_stringify](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_stringify.htm)). The function callback can be caught inside a [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 ```gml
 if (async_load[? "type"] == "FirebaseRemoteConfig_SetDefaultsAsync")
 {
@@ -421,7 +421,7 @@ if (async_load[? "type"] == "FirebaseRemoteConfig_SetDefaultsAsync")
     }
 }
 ```
-The code above matches the response against the correct event **type** , and logs the success of the operation.
+The code above matches the response against the correct event **type**, and logs the success of the operation.
 
 <br>
 

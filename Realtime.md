@@ -15,9 +15,9 @@ Before starting to use any Firebase extensions, you are required to follow some 
 >
 >  The **SDK** version is only available for the Android, iOS and Web targets; if you're targeting other devices, please follow the steps for **REST API**.
 
-[Create Project](Guides_Analytics#Create_Project) (skip this if you already have a project)
-[Firebase Console](Guides_Realtime#Firebase_Console) (enabling Firebase Realtime Database)
-[Platform Setup](Guides_Realtime#Platform_Setup) (configuring SDKs or REST API)
+* [Create Project](Guides_Analytics#Create_Project) (skip this if you already have a project)
+* [Firebase Console](Guides_Realtime#Firebase_Console) (enabling Firebase Realtime Database)
+* [Platform Setup](Guides_Realtime#Platform_Setup) (configuring SDKs or REST API)
 
 ## Functions
 
@@ -66,7 +66,9 @@ This module offers a collection of structs, which serve as custom data models fo
 
 This function is the entry point for database interactions using the Firebase Realtime Database extension.  It returns a **&lt; *dbEntryRef** &gt;* that can be further modified and configured using chained methods.
 
-Note: The Firebase Realtime Database implements a fluent-API meaning almost all functions return **self** allowing them to be chained and for you to build complex database interactions while keeping the code clean and easy to follow. Entries in the database are structs and are referred to in this documentation as *dbEntryRef::* ** These, under the hood, are structs that point to a specific path in the database (they are NOT the actual entry).
+> [!NOTE]
+>
+>  The Firebase Realtime Database implements a fluent-API meaning almost all functions return **self** allowing them to be chained and for you to build complex database interactions while keeping the code clean and easy to follow. Entries in the database are structs and are referred to in this documentation as *dbEntryRef::* ** These, under the hood, are structs that point to a specific path in the database (they are NOT the actual entry).
 
 <br>
 
@@ -172,7 +174,7 @@ if (async_load[? "type"] == "FirebaseRealTime_Listener")
     }
     else
     {
-        var errorMessage = async_load[? "errorMessage"];
+        var _errorMessage = async_load[? "errorMessage"];
     }
 }
 ```
@@ -243,11 +245,11 @@ if (async_load[? "type"] == "FirebaseRealTime_Exists")
     }
     else
     {
-        var errorMessage = async_load[?"errorMessage"];
+        var _errorMessage = async_load[?"errorMessage"];
     }
 }
 ```
-The code above matches the response against the correct event **type** , providing a success message if the entry exists in the database.
+The code above matches the response against the correct event **type**, providing a success message if the entry exists in the database.
 
 <br>
 
@@ -313,11 +315,11 @@ if (async_load[? "type"] == "FirebaseRealTime_Delete")
     }
     else
     {
-        var errorMessage = async_load[?"errorMessage"];
+        var _errorMessage = async_load[?"errorMessage"];
     }
 }
 ```
-The code above matches the response against the correct event **type** , providing a success message if **status** is valid.
+The code above matches the response against the correct event **type**, providing a success message if **status** is valid.
 
 <br>
 
@@ -507,7 +509,7 @@ This method appends the given relatives path to the current path of a Realtime D
 
 ```gml
 var _parentNode = "characters/player";
-var _nodeRef = FirebaseRealTime().Path(_parentNode).Child("heath");
+var _nodeRef = FirebaseRealTime().Path(_parentNode).Child("health");
 ```
 The code sample above will create a &lt;dbNodeRef&gt; to the `"characters/player"` path (using the [&lt;dbEntryRef&gt;.Path](realtime#dbentryrefpath) method) and afterwards append the relative path `"health"` to it, meaning the resulting reference (`nodeRef`) now points to the `"characters/player/health"` path.
 
@@ -665,7 +667,7 @@ if (async_load[? "type"] == "FirebaseRealTime_Read")
     }
 }
 ```
-The code above matches the response against the correct event **type** , providing the document **data** if the task succeeded.
+The code above matches the response against the correct event **type**, providing the document **data** if the task succeeded.
 
 <br>
 
@@ -733,8 +735,8 @@ listenerId = FirebaseRealTime().Path("enemies/bat/health").Set(999);
 listenerId = FirebaseRealTime().Path("enemies/bat/name").Set("Monster");
 
 // (3) Set value using a struct
-var data = { health: 100, magic: 99 };
-listenerId = FirebaseRealTime().Path("enemies/bat").Set(data);
+var _data = { health: 100, magic: 99 };
+listenerId = FirebaseRealTime().Path("enemies/bat").Set(_data);
 
 // (4) Time stamps
 var _data = {};

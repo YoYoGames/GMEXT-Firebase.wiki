@@ -320,6 +320,9 @@ In the Async Social event the event type is checked. When it is the string `"Loc
 
 This function creates a local push notification on Android.
 
+The function allows you to provide a custom icon image to display on the notification.
+You can save any sprite from GameMaker to a PNG file using the [sprite_save](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Asset_Management/Sprites/Sprite_Manipulation/sprite_save.htm) function and pass the resulting file as the `filename` parameter.
+
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Push Notification Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Push_Notifications.htm).
 
 <br>
@@ -336,7 +339,7 @@ This function operates asynchronously, which means that it does not immediately 
 |seconds|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|The number of seconds after which to display the notification|
 |title|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The notification title|
 |message|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The notification message|
-|data|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The notification data|
+|data|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Extra data to include with the notification (can be retrieved in the [async_load](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Variables/Builtin_Global_Variables/async_load.htm) in the async event)|
 |filename|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The path to a custom icon image to display on the notification|
 
 <br>
@@ -371,7 +374,10 @@ This event is triggered when the push notification is shown.
 
 ```gml
 /// Create Event
-LocalPushNotification_Create("notification", 10, "Title", "This is a notification!", "data_goes_here");
+icon_sprite = sprite_duplicate(spr_notification);
+sprite_save(icon_sprite, 0, "icon.png");
+sprite_delete(icon_sprite);
+LocalPushNotification_Create_Android("notification", 10, "Title", "This is a notification!", "data_goes_here", "icon.png");
 ```
 In the Create event a local push notification is created. The notification is shown after 10 seconds.
 ```gml

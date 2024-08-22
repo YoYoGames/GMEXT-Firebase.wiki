@@ -14,6 +14,7 @@ Check the [official page](https://firebase.google.com/products/analytics) for mo
 
 Before starting to use any Firebase extensions, you are required to follow some initial configuration steps. However if you've already done these for any of the other modules you can skip this configuration section and go straight to using the API functions.
 
+* [Create Project](Guides_Analytics#Create_Project)
 * [Platform Setup](Platform_Setup)
 
 ## Functions

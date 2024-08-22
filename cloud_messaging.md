@@ -12,7 +12,7 @@ Check the [official page](https://firebase.google.com/docs/cloud-messaging) for 
 Before starting to use any Firebase extensions, you are required to follow some initial configuration steps. However if you've already done these for any of the other modules you can skip this configuration section and go straight to using the API functions.
 
 * [Analytics Guides](Guides_Analytics)
-* [Cloud Messaging Guides](Guides_Cloud_Messaging)
+* [Cloud Messaging Guides](Guides_Cloud_Messaging) (**iOS** requires some additional steps)
 
 ## Functions
 

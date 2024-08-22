@@ -39,14 +39,14 @@ Below is the GameMaker compatibility table for each provider depending on the ta
 
 These are the available authentication setup guides that you can follow to implement the desired authentication method in your project.
 
-* [Apple](LogIns_Authentication#Apple_Authentication)
-* [Custom](LogIns_Authentication#Custom_Authentication)
-* [Email](LogIns_Authentication#Email_Authentication)
-* [Facebook](LogIns_Authentication#Facebook_Authentication)
-* [GameCenter](LogIns_Authentication#GameCenter_Authentication)
-* [Google](LogIns_Authentication#Google_Authentication)
-* [GooglePlay](LogIns_Authentication#Google_Play_Services_Authentication)
-* [Phone](LogIns_Authentication#Phone_Authentication)
+* [Apple Authentication](LogIns_Authentication#Apple_Authentication)
+* [Custom Authentication](LogIns_Authentication#Custom_Authentication)
+* [Email Authentication](LogIns_Authentication#Email_Authentication)
+* [Facebook Authentication](LogIns_Authentication#Facebook_Authentication)
+* [GameCenter Authentication](LogIns_Authentication#GameCenter_Authentication)
+* [Google Authentication](LogIns_Authentication#Google_Authentication)
+* [Google Play Services Authentication](LogIns_Authentication#Google_Play_Services_Authentication)
+* [Phone Authentication](LogIns_Authentication#Phone_Authentication)
 
 ## Functions
 

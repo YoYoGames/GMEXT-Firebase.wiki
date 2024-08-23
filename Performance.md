@@ -831,9 +831,9 @@ This function sets a String value for the specified attribute.
 
 |Argument|Type|Description|
 |----|----|----|
-|name|${type.string }|Trace name|
-|attribute|${type.string }|Attribute name|
-|value|${type.string }|Value of the attribute|
+|name|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Trace name|
+|attribute|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Attribute name|
+|value|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|Value of the attribute|
 
 <br>
 

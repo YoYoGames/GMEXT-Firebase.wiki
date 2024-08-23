@@ -7,9 +7,9 @@
   The Firebase Remote Config implementation uses SDK dependencies and therefore is only available on **Android**, **iOS** and **Web** targets. In this section we will cover the required setup necessary to start using the Firebase Remote Config extension in your game.
   Select your target platform below and follow the simple steps to get your project up and running (you only need follow these topics once per project):
 
-* [Android Setup](Platform_Setup#Android_Setup)
-* [iOS Setup](Platform_Setup#iOS_Setup)
-* [Web Setup](Platform_Setup#Web_Setup)
+* [Android Setup](platform_setup#Android_Setup)
+* [iOS Setup](platform_setup#iOS_Setup)
+* [Web Setup](platform_setup#Web_Setup)
 
 ## Enabling Remote Config
 

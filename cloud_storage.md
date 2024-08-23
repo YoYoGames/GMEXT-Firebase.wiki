@@ -6,9 +6,9 @@
 
 Before starting to use any Firebase extensions, you are required to follow some initial configuration steps.
 
-* [Create Project](Guides_Analytics#Create_Project)
-* [Firebase Console](Guides_Cloud_Storage#Firebase_Console)
-* [Platform Setup](Guides_Cloud_Storage#Platform_Setup)
+* [Create Project](guides_analytics#Create_Project)
+* [Firebase Console](guides_cloud_storage#Firebase_Console)
+* [platform setup](guides_cloud_storage#platform_setup)
 
 ## Functions
 

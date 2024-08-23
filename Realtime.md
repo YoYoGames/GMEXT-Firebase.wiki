@@ -15,9 +15,9 @@ Before starting to use any Firebase extensions, you are required to follow some 
 >
 >  The **SDK** version is only available for the Android, iOS and Web targets; if you're targeting other devices, please follow the steps for **REST API**.
 
-* [Create Project](Guides_Analytics#Create_Project) (skip this if you already have a project)
-* [Firebase Console](Guides_Realtime#Firebase_Console) (enabling Firebase Realtime Database)
-* [Platform Setup](Guides_Realtime#Platform_Setup) (configuring SDKs or REST API)
+* [Create Project](guides_analytics#Create_Project) (skip this if you already have a project)
+* [Firebase Console](guides_realtime#Firebase_Console) (enabling Firebase Realtime Database)
+* [platform setup](guides_realtime#platform_setup) (configuring SDKs or REST API)
 
 ## Functions
 
@@ -697,7 +697,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 |Argument|Type|Description|
 |----|----|----|
-|value|[Any](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|{real|string|struct} The data to be set within the current database entry.|
+|value|[Real](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm) or [String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) or [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm)|The data to be set within the current database entry.|
 
 <br>
 

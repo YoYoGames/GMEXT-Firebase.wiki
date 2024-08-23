@@ -30,10 +30,10 @@ Before being able to use the Firebase Realtime Database extension we need to con
   Firebase Realtime Database implementation uses both SDK (working on **Android**, **iOS** and **Web**) and also REST API that allows it to work on any other platform. In this section we will cover the steps necessary to start using the Firebase Realtime Database extension on your game.
   Select your target platform below and follow the simple steps to get your project up and running:
 
-* [Android Setup](Platform_Setup#Android_Setup) (once per project)
-* [iOS Setup](Platform_Setup#iOS_Setup) (once per project)
-* [Web Setup](Platform_Setup#Web_Setup) (once per project)
-* [REST API Setup](Platform_Setup#REST_API_Setup)
+* [Android Setup](platform_setup#Android_Setup) (once per project)
+* [iOS Setup](platform_setup#iOS_Setup) (once per project)
+* [Web Setup](platform_setup#Web_Setup) (once per project)
+* [REST API Setup](platform_setup#REST_API_Setup)
 
 ## Advanced Configuration
 

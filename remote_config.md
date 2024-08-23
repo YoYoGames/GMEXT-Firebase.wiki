@@ -16,7 +16,7 @@ Before you can start using any Firebase module extensions you are required to fo
 
 ## Functions
 
-The following functions are given for working with Firebase Remote Config extension:
+The following functions are given for working with the Firebase Remote Config extension:
 
 * [FirebaseRemoteConfig_FetchAndActivate](remote_config#firebaseremoteconfig_fetchandactivate)
 * [FirebaseRemoteConfig_GetDouble](remote_config#firebaseremoteconfig_getdouble)
@@ -25,6 +25,7 @@ The following functions are given for working with Firebase Remote Config extens
 * [FirebaseRemoteConfig_Initialize](remote_config#firebaseremoteconfig_initialize)
 * [FirebaseRemoteConfig_Reset](remote_config#firebaseremoteconfig_reset)
 * [FirebaseRemoteConfig_SetDefaultsAsync](remote_config#firebaseremoteconfig_setdefaultsasync)
+* [FirebaseRemoteConfig_AddOnConfigUpdateListener](remote_config#firebaseremoteconfig_addonconfigupdatelistener)
 
 <br>
 
@@ -422,6 +423,85 @@ if (async_load[? "type"] == "FirebaseRemoteConfig_SetDefaultsAsync")
 }
 ```
 The code above matches the response against the correct event **type**, and logs the success of the operation.
+
+<br>
+
+<br>
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
+# FirebaseRemoteConfig_AddOnConfigUpdateListener
+
+This function starts listening for real-time config updates from the Remote Config backend and automatically fetches updates from the RC backend when they are available.
+
+> [!NOTE]
+>
+>  This function is only available on Android and iOS.
+
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+
+<br>
+
+**Syntax:**
+
+> ```gml
+> FirebaseRemoteConfig_AddOnConfigUpdateListener()
+> ```
+
+<br>
+
+ <br>
+
+<br>
+
+**Returns:**
+
+> N/A
+
+<br>
+
+**Triggers:**
+
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+
+|Key|Type|Description|
+|----|----|----|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The string `"FirebaseRemoteConfig_AddOnConfigUpdateListener"`|
+|keys|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|An JSON-encoded array of strings|
+|success|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether successful|
+
+<br>
+
+**Example:**
+
+```gml
+/// Create Event
+if(os_type == os_android or os_type == os_ios)
+{
+    FirebaseRemoteConfig_AddOnConfigUpdateListener();
+}
+```
+In the [Create Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Object_Events.htm), the function is called if [os_type](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/OS_And_Compiler/os_type.htm) is either `os_android` or `os_ios`.
+```gml
+/// Async Social Event
+switch(async_load[?"type"])
+{
+    // @triggered by FirebaseRemoteConfig_FetchAndActivate()
+    case "FirebaseRemoteConfig_AddOnConfigUpdateListener":
+        if(async_load[?"success"])
+        {
+            var _arr_strings = json_parse(async_load[?"keys"]);
+            array_foreach(_arr_strings, show_debug_message);
+        }
+        break;
+
+    // Other cases..
+}
+```
+In the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm), the event type is checked. The `"FirebaseRemoteConfig_AddOnConfigUpdateListener"` event type indicates a config update.
+If the update is successful, the `"keys"` value is parsed using [json_parse](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_parse.htm) and the value of each string in the resulting array is output in a debug message (going through all items using [array_foreach](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Variable_Functions/array_foreach.htm)).
 
 <br>
 

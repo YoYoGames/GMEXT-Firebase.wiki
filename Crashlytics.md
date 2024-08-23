@@ -12,9 +12,9 @@ Check the [official page](https://firebase.google.com/products/crashlytics) for 
 
 Before starting to use any Firebase extensions, you are required to follow some general configuration steps; however the Crashlytics extension has some specific requirements which you can read in the pages below:
 
-* [Create Project](guides_analytics#Create_Project)
-* [Crashlytics Setup](guides_crashlytics#Crashlytics Setup)
-* [Building on iOS](guides_crashlytics#Building_on_iOS)
+* [Create Project](guides_analytics#create-project)
+* [Crashlytics Setup](guides_crashlytics#crashlytics-setup)
+* [Building on iOS](guides_crashlytics#building-on-ios)
 
 ## Functions
 

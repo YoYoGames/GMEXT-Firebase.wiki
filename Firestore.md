@@ -15,13 +15,18 @@ Before starting to use any Firebase extensions, you are required to follow some 
 >
 >  The **SDK** version is only available for the Android, iOS and Web targets; if you're targeting other devices please follow the steps for **REST API**.
 
-* [Create Project](guides_analytics#create-project) (skip this if you already have a project)
-* [Firebase Console](guides_firestore#firebase-console) (enabling Firebase Firestore)
-* [Platform Setup](guides_firestore#platform-setup) (configuring SDKs or REST API)
+* [Create Project](guides_analytics#Create_Project) (skip this if you already have a project)
+* [Firebase Console](guides_firestore#Firebase_Console) (enabling Firebase Firestore)
+* [Platform Setup](guides_firestore#Platform_Setup) (configuring SDKs or REST API)
 
 ## Functions
 
 The Firestore extension was implemented using a fluent-API (method chaining) approach and the entry point for interacting with the database is using the function [FirebaseFirestore](firestore#firebasefirestore), which will return a [dbReference](firestore#dbreference), that can be either a *&lt;dbCollection&gt;* or a *&lt;dbDocument&gt;*.
+
+> [!NOTE]
+>
+>  The write functions [&lt;dbReference&gt;.Set](firestore#dbreferenceset) and [&lt;dbReference&gt;.Update](firestore#dbreferenceupdate) can take a struct, an array or a JSON encoded string.
+
 The following functions are given for working with the Firebase Firestore extension:
 
 * [FirebaseFirestore](firestore#firebasefirestore)
@@ -531,7 +536,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 |Argument|Type|Description|
 |----|----|----|
-|json|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A JSON formatted string to fill the document with.|
+|json|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) or [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm) or [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)|A struct, array or JSON formatted string to fill the document with.|
 
 <br>
 
@@ -562,10 +567,13 @@ This function operates asynchronously, which means that it does not immediately 
 **Example:**
 
 ```gml
-var _json = json_stringify({ name: "Hero", level: 100 });
+var _data = { name: "Hero", level: 100 };
+var _json = json_stringify(_data);
 listenerId = FirebaseFirestore("myCollection/newDoc").Set(_json);
+// OR:
+// listenerId = FirebaseFirestore("myCollection/newDoc").Set(_data);
 ```
-The code above creates a JSON formatted string of a struct (using the [json_stringify](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_stringify.htm) function) and then sets the database document (`"myCollection/newDoc"`) to the new string. The function call will then return a listener ID (`listenerId`) that can be used inside a [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+The code above creates a JSON formatted string of a struct using the [json_stringify](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_stringify.htm) function (or directly from the struct as shown in the comments) and then sets the database document (`"myCollection/newDoc"`) to the new string. The function call will then return a listener ID (`listenerId`) that can be used inside a [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 ```gml
 if (async_load[? "type"] == "FirebaseFirestore_Document_Set")
 {
@@ -609,7 +617,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 |Argument|Type|Description|
 |----|----|----|
-|json|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A JSON formatted string to update the document with.|
+|json|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm) or [Struct](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Structs.htm) or [Array](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Arrays.htm)|A struct, array or JSON formatted string to fill the document with.|
 
 <br>
 
@@ -640,10 +648,13 @@ This function operates asynchronously, which means that it does not immediately 
 **Example:**
 
 ```gml
-var _json = json_stringify({ level: 200 });
+var _data = { level: 200 };
+var _json = json_stringify(_data);
 listenerId = FirebaseFirestore("myCollection/newDoc").Update(_json);
+// OR:
+// listenerId = FirebaseFirestore("myCollection/newDoc").Update(_data);
 ```
-The code above creates a JSON formatted string of a struct (using the [json_stringify](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_stringify.htm) function) and then updates the document (`"myCollection/newDoc"`) with the new key/value pairs (omitted keys will not be deleted). The function call will then return a listener ID (`listenerId`) that can be used inside a [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+The code above creates a JSON formatted string of a struct using the [json_stringify](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/File_Handling/Encoding_And_Hashing/json_stringify.htm) function (or directly from the struct as shown in the comments) and then updates the document (`"myCollection/newDoc"`) with the new key/value pairs (omitted keys will not be deleted). The function call will then return a listener ID (`listenerId`) that can be used inside a [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 ```gml
 if (async_load[? "type"] == "FirebaseFirestore_Document_Update")

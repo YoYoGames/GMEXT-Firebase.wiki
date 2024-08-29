@@ -15,9 +15,9 @@ Before starting to use any Firebase extensions, you are required to follow some 
 >
 >  The **SDK** version is only available for the Android, iOS and Web targets; if you're targeting other devices, please follow the steps for **REST API**.
 
-* [Create Project](guides_analytics#create-project) (skip this if you already have a project)
-* [Firebase Console](guides_realtime#firebase-console) (enabling Firebase Realtime Database)
-* [Platform Setup](guides_realtime#platform-setup) (configuring SDKs or REST API)
+* [Create Project](guides_analytics#Create_Project) (skip this if you already have a project)
+* [Firebase Console](guides_realtime#Firebase_Console) (enabling Firebase Realtime Database)
+* [Platform Setup](guides_realtime#Platform_Setup) (configuring SDKs or REST API)
 
 ## Functions
 

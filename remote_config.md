@@ -11,8 +11,8 @@ Check the [official page](https://firebase.google.com/docs/remote-config) for mo
 
 Before you can start using any Firebase module extensions you are required to follow some initial configuration. However if you've already done these for any of the other modules you can skip this configuration section and go straight to using the API functions.
 
-* [Create Project](guides_analytics#create-project)
-* [Platform Setup](guides_cloud_messaging#platform-setup) (**Remote Config** enabling steps are required)
+* [Create Project](guides_analytics#Create_Project)
+* [Platform Setup](guides_cloud_messaging#Platform_Setup) (**Remote Config** enabling steps are required)
 
 ## Functions
 

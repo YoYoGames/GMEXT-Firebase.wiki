@@ -40,9 +40,9 @@
 Firebase Analytics implementation uses SDK dependencies and therefore is only available on the **Android**, **iOS** and **Web** targets. In this section we will cover the required setup necessary to start using the Analytics extension on your game.
 Select your target platform below and follow the simple steps to get your project up and running (you only need follow this topics once per project):
 
-* [Android Setup](platform_setup#android-setup)
-* [iOS Setup](platform_setup#ios-setup)
-* [Web Setup](platform_setup#web-setup)
+* [Android Setup](platform_setup#Android_Setup)
+* [iOS Setup](platform_setup#iOS_Setup)
+* [Web Setup](platform_setup#Web_Setup)
 
 
 <br><br>

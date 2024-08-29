@@ -1,6 +1,6 @@
 * ### [Firebase](home)
 * ### [Platform Setup](platform_setup)
-* ### **Modules**
+* ### [Modules]
   * ### [Analytics](analytics)
     * ### [Analytics Guides](guides_analytics)
   * ### [Authentication](authentication)

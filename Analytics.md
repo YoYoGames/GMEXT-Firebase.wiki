@@ -29,6 +29,12 @@ The following functions are given for working with Analytics extension:
 * [FirebaseAnalytics_SetUserId](analytics#firebaseanalytics_setuserid)
 * [FirebaseAnalytics_SetUserProperty](analytics#firebaseanalytics_setuserproperty)
 
+## Constants
+
+The following constants are given for working with Firebase Analytics extension:
+
+* [FirebaseAnalyticsResult](analytics#firebaseanalyticsresult)
+
 <br>
 
 ---
@@ -38,6 +44,8 @@ The following functions are given for working with Analytics extension:
 # FirebaseAnalytics_LogEvent
 
 This function logs an app event. The event can have up to 25 parameters. Note that events with the same name must have the same parameters. Up to 500 event names are supported. Using predefined [FirebaseAnalytics.Event](https://firebase.google.com/docs/reference/android/com/google/firebase/analytics/FirebaseAnalytics.Event) and/or [FirebaseAnalytics.Param](https://firebase.google.com/docs/reference/android/com/google/firebase/analytics/FirebaseAnalytics.Param) is recommended for optimal reporting.
+
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 <br>
 
@@ -60,7 +68,19 @@ This function logs an app event. The event can have up to 25 parameters. Note th
 
 **Returns:**
 
-> N/A
+> [FirebaseAnalyticsResult](analytics#firebaseanalyticsresult)
+
+<br>
+
+**Triggers:**
+
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+
+|Key|Type|Description|
+|----|----|----|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The string `"FirebaseAnalytics_LogEvent"`|
+|success|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether or not the operation succeeded.|
+|error|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The error message if the operation fails.|
 
 <br>
 
@@ -105,7 +125,7 @@ This function clears all analytics data for the app from the current device and 
 
 **Returns:**
 
-> N/A
+> [FirebaseAnalyticsResult](analytics#firebaseanalyticsresult)
 
 <br>
 
@@ -152,7 +172,7 @@ This function is used to enable or disable analytics collection for the app on t
 
 **Returns:**
 
-> N/A
+> [FirebaseAnalyticsResult](analytics#firebaseanalyticsresult)
 
 <br>
 
@@ -177,7 +197,9 @@ The code above will check if a global variable is set to true and if so we will 
 
 # FirebaseAnalytics_SetDefaultEventParameters
 
-This function sets &quot;default&quot; parameters that will be provided with every event logged from the SDK, including automatic ones. The values passed in the parameters bundle will be added to the map of default event parameters. These parameters persist across app runs. They are of lower precedence than event parameters, so if an event parameter and a parameter set using this function have the same name, the value of the event parameter will be used. The same limitations on event parameters apply to default event parameters.
+This function sets "default" parameters that will be provided with every event logged from the SDK, including automatic ones. The values passed in the parameters bundle will be added to the map of default event parameters. These parameters persist across app runs. They are of lower precedence than event parameters, so if an event parameter and a parameter set using this function have the same name, the value of the event parameter will be used. The same limitations on event parameters apply to default event parameters.
+
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 <br>
 
@@ -189,7 +211,7 @@ This function sets &quot;default&quot; parameters that will be provided with eve
 
 |Argument|Type|Description|
 |----|----|----|
-|parameters|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A **JSON** **formatted** string of a struct to be added to **every** event. These parameters will be added to the default event parameters, replacing any existing parameter with the same name. Valid parameter values are **string** and **double** . Setting a key's value to `pointer_null` will clear that parameter.|
+|parameters|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A **JSON formatted** string of a struct to be added to **every** event. These parameters will be added to the default event parameters, replacing any existing parameter with the same name. Valid parameter values are **string** and **double** . Setting a key's value to `pointer_null` will clear that parameter.|
 
 <br>
 
@@ -199,7 +221,19 @@ This function sets &quot;default&quot; parameters that will be provided with eve
 
 **Returns:**
 
-> N/A
+> [FirebaseAnalyticsResult](analytics#firebaseanalyticsresult)
+
+<br>
+
+**Triggers:**
+
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+
+|Key|Type|Description|
+|----|----|----|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The string `"FirebaseAnalytics_SetDefaultEventParameters"`|
+|success|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether or not the operation succeeded.|
+|error|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The error message if the operation fails.|
 
 <br>
 
@@ -247,7 +281,7 @@ This function sets the duration of inactivity (in milliseconds) that terminates 
 
 **Returns:**
 
-> N/A
+> [FirebaseAnalyticsResult](analytics#firebaseanalyticsresult)
 
 <br>
 
@@ -290,7 +324,7 @@ This function sets the user ID property. This feature must be used in accordance
 
 **Returns:**
 
-> N/A
+> [FirebaseAnalyticsResult](analytics#firebaseanalyticsresult)
 
 <br>
 
@@ -334,7 +368,7 @@ This function sets a user property to the given value. Up to 25 user property na
 
 **Returns:**
 
-> N/A
+> [FirebaseAnalyticsResult](analytics#firebaseanalyticsresult)
 
 <br>
 
@@ -346,5 +380,32 @@ FirebaseAnalytics_SetUserProperty("location", "UK");
 The code above will set a user property `"location"` to the value `"UK"`.
 
 <br>
+
+<br>
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
+# FirebaseAnalyticsResult
+
+Represents the possible results for operations in the Analytics module.
+
+These constants are referenced by the following functions:
+
+* [FirebaseAnalytics_LogEvent](analytics#firebaseanalytics_logevent)
+* [FirebaseAnalytics_ResetAnalyticsData](analytics#firebaseanalytics_resetanalyticsdata)
+* [FirebaseAnalytics_SetAnalyticsCollectionEnabled](analytics#firebaseanalytics_setanalyticscollectionenabled)
+* [FirebaseAnalytics_SetDefaultEventParameters](analytics#firebaseanalytics_setdefaulteventparameters)
+* [FirebaseAnalytics_SetSessionTimeoutDuration](analytics#firebaseanalytics_setsessiontimeoutduration)
+* [FirebaseAnalytics_SetUserId](analytics#firebaseanalytics_setuserid)
+* [FirebaseAnalytics_SetUserProperty](analytics#firebaseanalytics_setuserproperty)
+
+<br>
+
+|Member|Description|
+|----|----|
+|`FIREBASE_ANALYTICS_SUCCESS`|Indicates the operation was completed successfully.|
+|`FIREBASE_ANALYTICS_ERROR_INVALID_PARAMETERS`|Indicates the operation failed due to invalid input parameters.|
 
 <br>

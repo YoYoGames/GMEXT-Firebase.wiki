@@ -27,10 +27,17 @@ The following functions are given for working with Firebase Crashlytics extensio
 * [FirebaseCrashlytics_Log](crashlytics#firebasecrashlytics_log)
 * [FirebaseCrashlytics_RecordException](crashlytics#firebasecrashlytics_recordexception)
 * [FirebaseCrashlytics_SetCustomKey](crashlytics#firebasecrashlytics_setcustomkey)
+* [FirebaseCrashlytics_SetCustomKeys](crashlytics#firebasecrashlytics_setcustomkeys)
 * [FirebaseCrashlytics_SetUserIdentifier](crashlytics#firebasecrashlytics_setuseridentifier)
 * [FirebaseCrashlytics_UnsentReports_Check](crashlytics#firebasecrashlytics_unsentreports_check)
 * [FirebaseCrashlytics_UnsentReports_Delete](crashlytics#firebasecrashlytics_unsentreports_delete)
 * [FirebaseCrashlytics_UnsentReports_Send](crashlytics#firebasecrashlytics_unsentreports_send)
+
+## Constants
+
+The following constants are given for working with Firebase Crashlytics extension:
+
+* [FirebaseCrashlyticsResult](crashlytics#firebasecrashlyticsresult)
 
 <br>
 
@@ -101,10 +108,6 @@ This function returns whether automatic data collection is enabled or not. The f
 
 * If [FirebaseCrashlytics_CrashlyticsCollectionEnabled_Set](crashlytics#firebasecrashlytics_crashlyticscollectionenabled_set) was called, uses its value.
 * If the `FirebaseCrashlyticsCollectionEnabled` key is in your app's `Info.plist`, uses that.
-
-> [!WARNING]
->
->  This function is only available on **iOS** targets.
 
 <br>
 
@@ -216,7 +219,7 @@ This function logs a message that is included in the next fatal or non-fatal rep
 
 **Returns:**
 
-> N/A
+> [FirebaseCrashlyticsResult](crashlytics#firebasecrashlyticsresult)
 
 <br>
 
@@ -259,7 +262,7 @@ Records a non-fatal report to send to Crashlytics. Non-fatal reports are manuall
 
 **Returns:**
 
-> N/A
+> [FirebaseCrashlyticsResult](crashlytics#firebasecrashlyticsresult)
 
 <br>
 
@@ -319,7 +322,7 @@ Crashlytics supports a maximum of 64 key/value pairs. New keys beyond that limit
 
 **Returns:**
 
-> N/A
+> [FirebaseCrashlyticsResult](crashlytics#firebasecrashlyticsresult)
 
 <br>
 
@@ -329,6 +332,65 @@ Crashlytics supports a maximum of 64 key/value pairs. New keys beyond that limit
 FirebaseCrashlytics_SetCustomKey("level", room_get_name(room));
 ```
 The code above sets the custom key `"level"` to be included in subsequent reports, which can help the developer know which room caused a certain crash.
+
+<br>
+
+<br>
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
+# FirebaseCrashlytics_SetCustomKeys
+
+Sets multiple custom key-value pairs for Crashlytics using a JSON-formatted string. Each key-value pair will be associated with subsequent fatal and non-fatal crash reports. If a key already exists, its value will be updated. The values of these keys at the time of a crash or non-fatal event are logged with that event and are visible in the session view on the Firebase Crashlytics console.
+
+Crashlytics supports a maximum of 64 key/value pairs. New keys beyond that limit are ignored. Keys or values that exceed 1024 characters are truncated.
+
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+
+<br>
+
+**Syntax:**
+
+> ```gml
+> FirebaseCrashlytics_SetCustomKeys(key_values)
+> ```
+
+|Argument|Type|Description|
+|----|----|----|
+|key_values|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|A json formatted string with key value pairs.|
+
+<br>
+
+ <br>
+
+<br>
+
+**Returns:**
+
+> [FirebaseCrashlyticsResult](crashlytics#firebasecrashlyticsresult)
+
+<br>
+
+**Triggers:**
+
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+
+|Key|Type|Description|
+|----|----|----|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The string `"FirebaseCrashlytics_SetCustomKeys"`|
+|success|[Boolean](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Overview/Data_Types.htm)|Whether or not the operation succeeded.|
+
+<br>
+
+**Example:**
+
+```gml
+var _data = { player: global.playerName, level: global.playerLevel };
+FirebaseCrashlytics_SetCustomKeys(json_stringify(_data));
+```
+The example above sets custom keys `"player"` and `"level"` to be included in subsequent crash reports. This can help developers understand the state of the game and identify which player and game level were active when a crash occurred.
 
 <br>
 
@@ -362,7 +424,7 @@ This function records a user ID (identifier) that is associated with subsequent 
 
 **Returns:**
 
-> N/A
+> [FirebaseCrashlyticsResult](crashlytics#firebasecrashlyticsresult)
 
 <br>
 
@@ -407,7 +469,7 @@ This function operates asynchronously, which means that it does not immediately 
 
 **Returns:**
 
-> N/A
+> [FirebaseCrashlyticsResult](crashlytics#firebasecrashlyticsresult)
 
 <br>
 
@@ -467,7 +529,7 @@ If automatic data collection is disabled, this function queues up any unsent rep
 
 **Returns:**
 
-> N/A
+> [FirebaseCrashlyticsResult](crashlytics#firebasecrashlyticsresult)
 
 <br>
 
@@ -512,7 +574,7 @@ If automatic data collection is disabled, this function queues up any unsent rep
 
 **Returns:**
 
-> N/A
+> [FirebaseCrashlyticsResult](crashlytics#firebasecrashlyticsresult)
 
 <br>
 
@@ -572,5 +634,33 @@ if (FirebaseCrashlytics_DidCrashOnPreviousExecution())
 The code above checks if the application crashed on its previous execution and in that case, sends all the unsent reports to the Crashlytics servers (using the function [FirebaseCrashlytics_UnsentReports_Send](crashlytics#firebasecrashlytics_unsentreports_send)).
 
 <br>
+
+<br>
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
+# FirebaseCrashlyticsResult
+
+Represents the possible results for operations in the Crashlytics module.
+
+These constants are referenced by the following functions:
+
+* [FirebaseCrashlytics_Log](crashlytics#firebasecrashlytics_log)
+* [FirebaseCrashlytics_RecordException](crashlytics#firebasecrashlytics_recordexception)
+* [FirebaseCrashlytics_SetCustomKey](crashlytics#firebasecrashlytics_setcustomkey)
+* [FirebaseCrashlytics_SetCustomKeys](crashlytics#firebasecrashlytics_setcustomkeys)
+* [FirebaseCrashlytics_SetUserIdentifier](crashlytics#firebasecrashlytics_setuseridentifier)
+* [FirebaseCrashlytics_UnsentReports_Check](crashlytics#firebasecrashlytics_unsentreports_check)
+* [FirebaseCrashlytics_UnsentReports_Delete](crashlytics#firebasecrashlytics_unsentreports_delete)
+* [FirebaseCrashlytics_UnsentReports_Send](crashlytics#firebasecrashlytics_unsentreports_send)
+
+<br>
+
+|Member|Description|
+|----|----|
+|`FIREBASE_CRASHLYTICS_SUCCESS`|Indicates the operation was completed successfully.|
+|`FIREBASE_CRASHLYTICS_ERROR_INVALID_PARAMETERS`|Indicates the operation failed due to invalid input parameters.|
 
 <br>

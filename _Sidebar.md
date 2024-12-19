@@ -3,6 +3,8 @@
 * ### [Modules]
   * ### [Analytics](analytics)
     * ### [Analytics Guides](guides_analytics)
+  * ### [App Check](app_check)
+    * ### [App Check Guide](guides_app_check)
   * ### [Authentication](authentication)
     * ### [Authentication Guides](guides_authentication)
     * ### [Authentication Logins](logins_authentication)
@@ -22,4 +24,3 @@
     * ### [Realtime Guides](guides_realtime)
   * ### [Remote Config](remote_config)
     * ### [Remote Config Guides](guides_remote_config)
-  * ### [Local Notifications](local_notifications)

@@ -77,7 +77,7 @@
 4. After some loading you need to click on Continue, after which you will see the following page:<br>
       ![](assets/CloudFunctions2.PNG)
 
-5. We are done configuring the Firebase Console. We can now continue to [Create and Deploy](setup_cloud_functions#Create_and_Deploy).
+5. We are done configuring the Firebase Console. We can now continue to [Create and Deploy](setup_cloud_functions#create-and-deploy).
 
 
 <br><br>

@@ -37,9 +37,9 @@
 >
 > Web target exports will have limited functionality.
 
-* [Android Setup](platform_setup#Android_Setup) (once per project)
-* [iOS Setup](platform_setup#iOS_Setup) (once per project)
-* [Web Setup](platform_setup#Web_Setup) (once per project)
+* {page.platform_setup#Android_Setup} (once per project)
+* {page.platform_setup#iOS_Setup} (once per project)
+* {page.platform_setup#Web_Setup} (once per project)
 
 
 <br><br>

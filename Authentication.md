@@ -15,9 +15,9 @@ Check the [official page](https://firebase.google.com/docs/auth) for more inform
 
 Before starting to use any Firebase extensions, you are required to follow some initial configuration steps.
 
-* [Create Project](guides_analytics#Create_Project) (skip this if you already have a project)
-* [Firebase Console](guides_authentication#Firebase_Console) (enabling Firebase Authentication)
-* [Platform Setup](guides_authentication#Platform_Setup) (configure SDKs or REST API)
+* [Create Project](guides_analytics#create-project) (skip this if you already have a project)
+* [Firebase Console](guides_authentication#firebase-console) (enabling Firebase Authentication)
+* [Platform Setup](guides_authentication#platform-setup) (configure SDKs or REST API)
 
 ## Compatibility
 
@@ -39,14 +39,14 @@ Below is the GameMaker compatibility table for each provider depending on the ta
 
 These are the available authentication setup guides that you can follow to implement the desired authentication method in your project.
 
-* [Apple Authentication](logins_authentication#Apple_Authentication)
-* [Custom Authentication](logins_authentication#Custom_Authentication)
-* [Email Authentication](logins_authentication#Email_Authentication)
-* [Facebook Authentication](logins_authentication#Facebook_Authentication)
-* [GameCenter Authentication](logins_authentication#GameCenter_Authentication)
-* [Google Authentication](logins_authentication#Google_Authentication)
-* [Google Play Services Authentication](logins_authentication#Google_Play_Services_Authentication)
-* [Phone Authentication](logins_authentication#Phone_Authentication)
+* [Apple Authentication](logins_authentication#apple-authentication)
+* [Custom Authentication](logins_authentication#custom-authentication)
+* [Email Authentication](logins_authentication#email-authentication)
+* [Facebook Authentication](logins_authentication#facebook-authentication)
+* [GameCenter Authentication](logins_authentication#gamecenter-authentication)
+* [Google Authentication](logins_authentication#google-authentication)
+* [Google Play Services Authentication](logins_authentication#google-play-services-authentication)
+* [Phone Authentication](logins_authentication#phone-authentication)
 
 ## Functions
 
@@ -950,7 +950,7 @@ The code above will return a JSON formatted string of an array with raw user dat
 
 # FirebaseAuthentication_LinkWithEmailPassword
 
-This function establishes a link between an email/password pair and the current user (used for [Email Authentication](logins_authentication#Email_Authentication) based authentication). The returned value is a listener identifier that can be used for tracking progress on the request.
+This function establishes a link between an email/password pair and the current user (used for [Email Authentication](logins_authentication#email-authentication) based authentication). The returned value is a listener identifier that can be used for tracking progress on the request.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -1024,7 +1024,7 @@ The code above matches the response against the correct event **type**, checks f
 
 # FirebaseAuthentication_LinkWithOAuthCredential
 
-This function establishes a link between an OAuth credential and the current user  (used for [Apple Authentication](logins_authentication#Apple_Authentication), ?{page.logins_authentication#Facebook_Authentication}, [Google Authentication](logins_authentication#Google_Authentication) and [Google Play Services Authentication](logins_authentication#Google_Play_Services_Authentication) based authentications). The returned value is a listener identifier that can be used for tracking progress on the request.
+This function establishes a link between an OAuth credential and the current user  (used for [Apple Authentication](logins_authentication#apple-authentication), ?{page.logins_authentication#Facebook_Authentication}, [Google Authentication](logins_authentication#google-authentication) and [Google Play Services Authentication](logins_authentication#google-play-services-authentication) based authentications). The returned value is a listener identifier that can be used for tracking progress on the request.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -1175,7 +1175,7 @@ The code above matches the response against the correct event **type**, checks f
 
 # FirebaseAuthentication_ReauthenticateWithEmail
 
-This function re-authenticates the current user using an email/password (used for [Email Authentication](logins_authentication#Email_Authentication) based authentication). The returned value is a listener identifier that can be used for tracking progress on the request.
+This function re-authenticates the current user using an email/password (used for [Email Authentication](logins_authentication#email-authentication) based authentication). The returned value is a listener identifier that can be used for tracking progress on the request.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -1249,7 +1249,7 @@ The code above matches the response against the correct event **type**, checks f
 
 # FirebaseAuthentication_ReauthenticateWithOAuth
 
-This function re-authenticates the current user using an OAuth credential (used for [Apple Authentication](logins_authentication#Apple_Authentication), [Facebook Authentication](logins_authentication#Facebook_Authentication), [Google Authentication](logins_authentication#Google_Authentication) and [Google Play Services Authentication](logins_authentication#Google_Play_Services_Authentication)). The returned value is a listener identifier that can be used for tracking progress on the request.
+This function re-authenticates the current user using an OAuth credential (used for [Apple Authentication](logins_authentication#apple-authentication), [Facebook Authentication](logins_authentication#facebook-authentication), [Google Authentication](logins_authentication#google-authentication) and [Google Play Services Authentication](logins_authentication#google-play-services-authentication)). The returned value is a listener identifier that can be used for tracking progress on the request.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -1541,7 +1541,7 @@ The code above matches the response against the correct event **type**, checks f
 
 # FirebaseAuthentication_SendEmailVerification
 
-This function sends an email verification to the current user (used for [Email Authentication](logins_authentication#Email_Authentication) based authentication) and returns a listener identifier that can be used for tracking progress on the request.
+This function sends an email verification to the current user (used for [Email Authentication](logins_authentication#email-authentication) based authentication) and returns a listener identifier that can be used for tracking progress on the request.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -1613,7 +1613,7 @@ The code above matches the response against the correct event **type**, checks f
 
 # FirebaseAuthentication_SendPasswordResetEmail
 
-This function sends a password reset email to the current user (used for [Email Authentication](logins_authentication#Email_Authentication) based authentication) and returns a listener identifier that can be used for tracking progress on the request.
+This function sends a password reset email to the current user (used for [Email Authentication](logins_authentication#email-authentication) based authentication) and returns a listener identifier that can be used for tracking progress on the request.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -1686,7 +1686,7 @@ The code above matches the response against the correct event **type**, checks f
 
 # FirebaseAuthentication_SendVerificationCode
 
-This function sends a verification code and requests for a **sessionInfo**  key (used for [Phone Authentication](logins_authentication#Phone_Authentication) based authentication), it then returns a listener identifier that can be used for tracking progress on the request.
+This function sends a verification code and requests for a **sessionInfo**  key (used for [Phone Authentication](logins_authentication#phone-authentication) based authentication), it then returns a listener identifier that can be used for tracking progress on the request.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -1829,7 +1829,7 @@ The code above matches the response against the correct event **type**, checks f
 
 # FirebaseAuthentication_SignIn_Email
 
-This function signs in a user with an email and password (used for [Email Authentication](logins_authentication#Email_Authentication) based authentication) and returns a listener identifier that can be used for tracking progress on the request.
+This function signs in a user with an email and password (used for [Email Authentication](logins_authentication#email-authentication) based authentication) and returns a listener identifier that can be used for tracking progress on the request.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -1903,7 +1903,7 @@ The code above matches the response against the correct event **type**, checks f
 
 # FirebaseAuthentication_SignIn_OAuth
 
-This function signs in a user with an OAuth credential (used for [Apple Authentication](logins_authentication#Apple_Authentication), [Facebook Authentication](logins_authentication#Facebook_Authentication), [Google Authentication](logins_authentication#Google_Authentication) and [Google Play Services Authentication](logins_authentication#Google_Play_Services_Authentication) based authentications) and returns a listener identifier that can be used for tracking progress on the request.
+This function signs in a user with an OAuth credential (used for [Apple Authentication](logins_authentication#apple-authentication), [Facebook Authentication](logins_authentication#facebook-authentication), [Google Authentication](logins_authentication#google-authentication) and [Google Play Services Authentication](logins_authentication#google-play-services-authentication) based authentications) and returns a listener identifier that can be used for tracking progress on the request.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -1979,7 +1979,7 @@ The code above matches the response against the correct event **type**, checks f
 
 # FirebaseAuthentication_SignInWithCustomToken
 
-This function tries to sign in a user with a given custom token. Use this function after you retrieve a Firebase Auth Custom Token from your server (used with [Custom Authentication](logins_authentication#Custom_Authentication)). The function returns a listener identifier that can be used for tracking progress on the request.
+This function tries to sign in a user with a given custom token. Use this function after you retrieve a Firebase Auth Custom Token from your server (used with [Custom Authentication](logins_authentication#custom-authentication)). The function returns a listener identifier that can be used for tracking progress on the request.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -2052,7 +2052,7 @@ The code above matches the response against the correct event listener **id**, c
 
 # FirebaseAuthentication_SignInWithPhoneNumber
 
-This function signs in a user with a phone number (used for [Phone Authentication](logins_authentication#Phone_Authentication) based authentication) and returns a listener identifier that can be used for tracking progress on the request.
+This function signs in a user with a phone number (used for [Phone Authentication](logins_authentication#phone-authentication) based authentication) and returns a listener identifier that can be used for tracking progress on the request.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -2167,7 +2167,7 @@ The code above will log the current user out of the Firebase Authentication syst
 
 # FirebaseAuthentication_SignUp_Email
 
-This function signs up a user with an email and password (used for [Email Authentication](logins_authentication#Email_Authentication) based authentication) and returns a listener identifier that can be used for tracking progress on the request.
+This function signs up a user with an email and password (used for [Email Authentication](logins_authentication#email-authentication) based authentication) and returns a listener identifier that can be used for tracking progress on the request.
 
 This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
@@ -2315,7 +2315,7 @@ The code above matches the response against the correct event listener **id**, c
 
 # SDKFirebaseAuthentication_LinkWithGameCenter
 
-This function links a Game Center account to the current user (used for [GameCenter Authentication](logins_authentication#GameCenter_Authentication)) based authentication) and returns a listener identifier that can be used for tracking progress on the request.
+This function links a Game Center account to the current user (used for [GameCenter Authentication](logins_authentication#gamecenter-authentication)) based authentication) and returns a listener identifier that can be used for tracking progress on the request.
 
 > [!WARNING]
 >
@@ -2440,7 +2440,7 @@ This function operates asynchronously, which means that it does not immediately 
 ```gml
 listenerId = SDKFirebaseAuthentication_LinkWithProvider("apple.com");
 ```
-In the code above we attempt to link the current user to the `"apple.com"` provider (see [Apple Authentication](logins_authentication#Apple_Authentication) for more information on this authentication method). The function call will then return a listener ID (`listenerId`) that can be used inside a [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+In the code above we attempt to link the current user to the `"apple.com"` provider (see [Apple Authentication](logins_authentication#apple-authentication) for more information on this authentication method). The function call will then return a listener ID (`listenerId`) that can be used inside a [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 ```gml
 if (async_load[? "id"] == listenerId)
 {
@@ -2466,7 +2466,7 @@ The code above matches the response against the correct event listener **id**, c
 
 # SDKFirebaseAuthentication_ReauthenticateWithGameCenter
 
-This function re-authenticates the user using a Game Center account (used for [GameCenter Authentication](logins_authentication#GameCenter_Authentication) based authentication) and returns a listener identifier that can be used for tracking progress on the request.
+This function re-authenticates the user using a Game Center account (used for [GameCenter Authentication](logins_authentication#gamecenter-authentication) based authentication) and returns a listener identifier that can be used for tracking progress on the request.
 
 > [!WARNING]
 >
@@ -2590,7 +2590,7 @@ This function operates asynchronously, which means that it does not immediately 
 ```gml
 listenerId = SDKFirebaseAuthentication_ReauthenticateWithProvider("apple.com");
 ```
-In the code above we attempt to re-authenticate the current user to the `"apple.com"` provider (see [Apple Authentication](logins_authentication#Apple_Authentication) for more information on this authentication method). The function call will then return a listener ID (`listenerId`) that can be used inside a [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+In the code above we attempt to re-authenticate the current user to the `"apple.com"` provider (see [Apple Authentication](logins_authentication#apple-authentication) for more information on this authentication method). The function call will then return a listener ID (`listenerId`) that can be used inside a [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 ```gml
 if (async_load[? "id"] == listenerId)
@@ -2617,7 +2617,7 @@ The code above matches the response against the correct event listener **id**, c
 
 # SDKFirebaseAuthentication_SignIn_GameCenter
 
-This function signs in the current user with a Game Center account (used for [GameCenter Authentication](logins_authentication#GameCenter_Authentication) based authentication) and returns a listener identifier that can be used for tracking progress on the request.
+This function signs in the current user with a Game Center account (used for [GameCenter Authentication](logins_authentication#gamecenter-authentication) based authentication) and returns a listener identifier that can be used for tracking progress on the request.
 
 > [!WARNING]
 >
@@ -2742,7 +2742,7 @@ This function operates asynchronously, which means that it does not immediately 
 ```gml
 listenerId = SDKFirebaseAuthentication_SignInWithProvider("apple.com");
 ```
-In the code above we attempt to sign in the current user using the `"apple.com"` provider (see [Apple Authentication](logins_authentication#Apple_Authentication) for more information on this authentication method). The function call will then return a listener ID (`listenerId`) that can be used inside a [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+In the code above we attempt to sign in the current user using the `"apple.com"` provider (see [Apple Authentication](logins_authentication#apple-authentication) for more information on this authentication method). The function call will then return a listener ID (`listenerId`) that can be used inside a [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
 
 ```gml
 if (async_load[? "id"] == listenerId)

@@ -24,6 +24,13 @@ The following functions are provided for working with the Firebase Cloud Messagi
 * [FirebaseCloudMessaging_SetAutoInitEnabled](cloud_messaging#firebasecloudmessaging_setautoinitenabled)
 * [FirebaseCloudMessaging_SubscribeToTopic](cloud_messaging#firebasecloudmessaging_subscribetotopic)
 * [FirebaseCloudMessaging_UnsubscribeFromTopic](cloud_messaging#firebasecloudmessaging_unsubscribefromtopic)
+* [FirebaseCloudMessaging_RequestPermission](cloud_messaging#firebasecloudmessaging_requestpermission)
+
+## Constants
+
+This module includes a set of predefined constants that can be utilized for various purposes. Browse through the available constants to find values relevant to your needs and enhance the efficiency of your code.
+
+* [FIREBASECLOUDMESSAGING_STATE](cloud_messaging#firebasecloudmessaging_state)
 
 <br>
 
@@ -390,5 +397,115 @@ if(async_load[?"type"] == "FirebaseCloudMessaging_UnsubscribeFromTopic")
 The code above matches the response against the correct event **type**, and if the tasks succeeds it stores the topic value in a local variable (`_topic`) and logs the success of the operation.
 
 <br>
+
+<br>
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
+# FirebaseCloudMessaging_RequestPermission
+
+This function requests the necessary permissions for remote notifications on iOS and registers to receive them if the permissions could be successfully obtained.
+
+This function operates asynchronously, which means that it does not immediately return the requested result. Instead, upon completion of the task, it will trigger the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm).
+
+<br>
+
+**Syntax:**
+
+> ```gml
+> FirebaseCloudMessaging_RequestPermission()
+> ```
+
+<br>
+
+ <br>
+
+<br>
+
+**Returns:**
+
+> N/A
+
+<br>
+
+**Triggers:**
+
+> [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm)
+
+|Key|Type|Description|
+|----|----|----|
+|type|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The string `"FirebaseCloudMessaging_RequestPermission"`|
+|state|[FIREBASECLOUDMESSAGING_STATE](cloud_messaging#firebasecloudmessaging_state)|The state of the permission request|
+|error|[String](https://manual.gamemaker.io/monthly/en/GameMaker_Language/GML_Reference/Strings/Strings.htm)|The error message, if permissions weren't granted|
+
+<br>
+
+**Example:**
+
+```gml
+/// Function Call
+FirebaseCloudMessaging_RequestPermission();
+```
+First the function is called to request permissions for remote notifications.
+
+```gml
+/// Async Social Event
+switch(async_load[?"type"])
+{
+    case "FirebaseMessaging_OnNewToken":
+        show_debug_message("FCM OnNewToken: " + async_load[?"value"]);
+	   break;
+
+    case "FirebaseCloudMessaging_RequestPermission":
+        switch(async_load[?"state"])
+        {
+            case FIREBASECLOUDMESSAGING_STATE_GRANTED:
+                show_debug_message("Notifications Granted");
+            break;
+
+            case FIREBASECLOUDMESSAGING_STATE_NOT_GRANTED:
+                show_debug_message("Notifications Not Granted");
+            break;
+
+            case FIREBASECLOUDMESSAGING_STATE_AUTHORIZED:
+                show_debug_message("Notifications Authorized");
+            break;
+
+            case FIREBASECLOUDMESSAGING_STATE_DENIED:
+                show_debug_message("Notifications Denied");
+            break;
+        }
+
+    break;
+}
+```
+In the [Social Async Event](https://manual.gamemaker.io/monthly/en/The_Asset_Editors/Object_Properties/Async_Events/Social.htm) a debug message is output to inform about the state of the permission request.
+
+<br>
+
+<br>
+
+---
+
+<p align="right"><a href="#top">Back To Top</a></p>
+
+# FIREBASECLOUDMESSAGING_STATE
+
+This set of constants represent the various states of a permission request.
+
+These constants are referenced by the following functions:
+
+* [FirebaseCloudMessaging_RequestPermission](cloud_messaging#firebasecloudmessaging_requestpermission)
+
+<br>
+
+|Member|Description|
+|----|----|
+|`FIREBASECLOUDMESSAGING_STATE_GRANTED`|The permissions were granted|
+|`FIREBASECLOUDMESSAGING_STATE_NOT_GRANTED`|The permissions weren't granted|
+|`FIREBASECLOUDMESSAGING_STATE_AUTHORIZED`|Already authorised|
+|`FIREBASECLOUDMESSAGING_STATE_DENIED`|The permissions were denied|
 
 <br>
